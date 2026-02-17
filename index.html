@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ravi Kumar - AI & Robotics Enthusiast | Computer Science Engineering Student | Portfolio showcasing AI/ML projects, Jetson robotics, and innovative tech solutions">
+    <meta name="keywords" content="Ravi Kumar, AI, Machine Learning, Robotics, NVIDIA Jetson, Computer Science, Portfolio">
+    <meta name="author" content="Ravi Kumar"> 
+    
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="Ravi Kumar - AI & Robotics Engineer">
+    <meta property="og:description" content="Computer Science Student passionate about AI, ML, and Robotics">
+    <meta property="og:type" content="website">
+    
+    <title>Ravi Kumar | AI & Robotics Enthusiast</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">RK<span class="logo-dot">.</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Hi, I'm</span>
+                        <span class="title-name">Ravi Kumar</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span class="subtitle-item">AI & Robotics Enthusiast</span>
+                        <span class="subtitle-divider">|</span>
+                        <span class="subtitle-item">Web Developer</span>
+                        <span class="subtitle-divider">|</span>
+                        <span class="subtitle-item">CSE Student</span>
+                        <span class="subtitle-divider">|</span>
+                        <span class="subtitle-item">Problem Solver</span>
+                    </h2>
+                    <p class="hero-description">
+                        Passionate about pushing the boundaries of <span class="highlight">Artificial Intelligence</span>, 
+                        <span class="highlight">Machine Learning</span> and <span class="highlight">Robotics</span> alongwith <span class="highlight">Web Development</span>. 
+                        I transform complex problems into elegant tech solutions, specializing in building intelligent 
+                        systems that bridge the gap between cutting-edge research and real-world applications.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://raw.githubusercontent.com/ravikumarxy321/CarrierAssets/ef690a829537ebc960d0db66cc1c4022fee7e4ba/CV.pdf" class="btn btn-secondary" id="downloadResume">
+                            <span>Download Resume</span>
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <div class="image-glow"></div>
+                        <img src="https://raw.githubusercontent.com/ravikumarxy321/CarrierAssets/ef690a829537ebc960d0db66cc1c4022fee7e4ba/ProfilePic.jpg" alt="Ravi Kumar Profile" class="profile-image">
+                        <div class="image-frame"></div>
+                    </div>
+                    <div class="floating-badges">
+                        <div class="badge badge-robot">
+                            <i class="fas fa-robot"></i>
+                            <span>Robotics</span>
+                        </div>
+                        <div class="badge badge-code">
+                            <i class="fas fa-code"></i>
+                            <span>Web Developer</span>
+                        </div>
+                        <div class="badge badge-ai">
+                            <i class="fas fa-brain"></i>
+                            <span>AI/ML</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">01.</span>
+                    About Me
+                </h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-paragraph">
+                        I'm a Computer Science Engineering student with an unwavering passion for creating intelligent 
+                        systems that solve real-world problems. My journey in tech is driven by curiosity and the desire 
+                        to push technological boundaries.
+                    </p>
+                    <p class="about-paragraph">
+                        My expertise spans across <strong>Artificial Intelligence</strong>, <strong>Machine Learning</strong>, 
+                        and <strong>Robotics</strong>. I'm currently working extensively with <strong>NVIDIA Jetson platforms</strong> 
+                        to build edge AI applications, developing intelligent <strong>voice assistants</strong>, and created 
+                        autonomous systems that perceive and interact with the physical world.
+                    </p>
+                    <p class="about-paragraph">
+                        I believe in the power of <strong>continuous learning</strong> and <strong>hands-on experimentation</strong>. 
+                        Whether it's training ML Models, programming microcontrollers, or architecting scalable systems, 
+                        I approach every challenge with analytical thinking and creative problem-solving.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Strong foundation in algorithms and data structures</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Hands-on experience with edge AI and embedded systems</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Passionate about building innovative tech solutions</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-target="6">0</h3>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-target="3">0</h3>
+                            <p class="stat-label">Hackathons</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-code-branch"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-target="30+">0</h3>
+                            <p class="stat-label">GitHub Commits</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">02.</span>
+                    Skills & Technologies
+                </h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-brain category-icon"></i>
+                        <h3 class="category-title">Programming</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C,C++</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Java,DSA</span>
+                                <span class="skill-level">40%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="40"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">ML</span>
+                                <span class="skill-level">25%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="25"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+<!-- AI/ML Technologies -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-code category-icon"></i>
+                        <h3 class="category-title">Web Dev</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML+CSS</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Javascript</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">React</span>
+                                <span class="skill-level">55%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="55"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+
+                <!-- AI/ML Technologies
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-brain category-icon"></i>
+                        <h3 class="category-title">AI / ML</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">TensorFlow</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">PyTorch</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">OpenCV</span>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Hardware -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-microchip category-icon"></i>
+                        <h3 class="category-title">Hardware</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">NVIDIA Jetson Orin Nano</span>
+                                <span class="skill-level">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="87"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Arduino</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Circuit Design</span>
+                                <span class="skill-level">33%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="33"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-tools category-icon"></i>
+                        <h3 class="category-title">Tools</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git</span>
+                                <span class="skill-level">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Linux</span>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="88"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Latex</span>
+                                <span class="skill-level">97%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="97"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">03.</span>
+                    Featured Projects
+                </h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="projects-grid">
+
+                
+
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://plus.unsplash.com/premium_photo-1718090610951-81c1b2ef107c?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Interactive Sudoku Game">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Project">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Interactive Sudoku Game</h3>
+                            <div class="project-category">Web Development</div>
+                        </div>
+                        <p class="project-description">
+                            Engineered Sudoku puzzle generator using recursive backtracking algorithm to create valid 9x9 grids with
+                            unique solutions, implementing cell removal logic to generate playable
+                            puzzles with configurable difficulty levels (Easy, Medium, Hard)
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Javascript</span>
+                
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ravikumarxy321/sudoku" class="project-btn">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://ravikumarxy321.github.io/sudoku/" class="project-btn">
+                                <i class="fas fa-play"></i>
+                                <span>Demo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://plus.unsplash.com/premium_photo-1719575633377-89d539244e95?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chat App">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Project">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Chat Application Using Python</h3>
+                            <div class="project-category">App Dev</div>
+                        </div>
+                        <p class="project-description">
+                            Developed a real-time chat application using Python with WebSocket protocoL for bidirectional communication between
+                            clients and server.Implemented asynchronous I/O operations using asyncio library to handle multiple concurrent client connections efficiently.Built event-driven architecture supporting instant message delivery, user presence detection, and connection state
+                            management.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Asyncio</span>
+                            <span class="tech-tag">Web Socket Protocol</span>
+                            <span class="tech-tag">Event-Driven Architecture</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" class="project-btn">
+                                <i class="fas fa-play"></i>
+                                <span>Demo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+                <!-- Project 3
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800&h=600&fit=crop" alt="Blockchain System">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Project">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Blockchain Ledger System</h3>
+                            <div class="project-category">Blockchain</div>
+                        </div>
+                        <p class="project-description">
+                            Implemented a decentralized blockchain ledger with proof-of-work consensus mechanism. 
+                            Features transaction validation, smart contracts, and distributed network architecture.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Cryptography</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" class="project-btn">
+                                <i class="fas fa-play"></i>
+                                <span>Demo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div> -->
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://plus.unsplash.com/premium_photo-1720610706902-f92d98fb8b35?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Event Management">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View Project">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Media Discovery Platform</h3>
+                            <div class="project-category">Web Development</div>
+                        </div>
+                        <p class="project-description">
+                            sponsive sections using HTML5 and CSS3, implementing Flexbox
+                            for layout management, CSS animations for SVG graphics, and
+                            media queries for mobile-first responsive design
+                            Engineered advanced CSS-only interactive components including
+                            hamburger navigation menu, modal dialogs for content details,
+                            hover-triggered action buttons, and watchlist toggle functionality without JavaScript dependency
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Responsive</span>
+                            
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" class="project-btn">
+                                <i class="fas fa-play"></i>
+                                <span>Demo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">04.</span>
+                    Achievements & Leadership
+                </h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="achievement-title">AI/ML Club Member</h3>
+                    <p class="achievement-description">
+                        Active member of the college AI/ML club, contributing to workshops on deep learning, 
+                        computer vision, and collaborative research projects.
+                    </p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="achievement-title">Hackathon Participant</h3>
+                    <p class="achievement-description">
+                        Participated in 3+ national-level hackathons, including Smart India Hackathon and various 
+                        tech fests, building innovative solutions under time constraints.
+                    </p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 class="achievement-title">Technical Event Organizer</h3>
+                    <p class="achievement-description">
+                        Organized and coordinated multiple technical events including coding competitions, 
+                        tech talks, and workshops attended by 200+ students.
+                    </p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="achievement-title">Certifications</h3>
+                    <p class="achievement-description">
+                        Completed certifications in Intro to Computers, HTML-TST001, C-TST002 From IIT Bombay Spoken Tutorials,
+                         60+ Google Cloud Skill Badges & more...
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-number">05.</span>
+                    Get In Touch
+                </h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-heading">Let's Connect</h3>
+                    <p class="contact-text">
+                        I'm always excited to collaborate on innovative projects, discuss emerging technologies, 
+                        or explore new opportunities. Feel free to reach out!
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:ravikumarxy321@gmail.com" class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">Email</span>
+                                <span class="method-value">ravikumarxy321@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com/in/ravikumarxy321" target="_blank" class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">LinkedIn</span>
+                                <span class="method-value">linkedin.com/in/ravikumarxy321</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/ravikumarxy321" target="_blank" class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">GitHub</span>
+                                <span class="method-value">github.com/ravikumarxy321</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Your Name" required>
+                        <label class="form-label">Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-input" placeholder="Your Email" required>
+                        <label class="form-label">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Subject" required>
+                        <label class="form-label">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input form-textarea" placeholder="Your Message" rows="5" required></textarea>
+                        <label class="form-label">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2026 Ravi Kumar. Designed & Built with passion for technology.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/ravikumarxy321" target="_blank" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/ravikumarxy321" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://instagram.com/ravikumarxy321" target="_blank" class="social-link" aria-label="Twitter">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://twitter.com/ravikumarxy321" target="_blank" class="social-link" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="mailto:ravikumarxy321@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
