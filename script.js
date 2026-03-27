@@ -319,8 +319,8 @@ const downloadResumeBtn = document.getElementById('downloadResume');
 downloadResumeBtn.addEventListener('click', function(e) {
     e.preventDefault();
     const link = document.createElement('a');
-    link.href = 'https://github.com/ravikumarxy321/CarrierAssets/blob/main/CV.pdf'
-    link.download = 'https://github.com/ravikumarxy321/CarrierAssets/blob/main/CV.pdf'
+    link.href = 'https://github.com/ravikumarxy321/CarrierAssets/blob/f750e724d981daa56f68c3e6a5ff853f014712f6/CV.pdf'
+    link.download = 'https://github.com/ravikumarxy321/CarrierAssets/blob/f750e724d981daa56f68c3e6a5ff853f014712f6/CV.pdf'
     link.click();
     showNotification('Resume downloaded successfully!', 'success');
     
